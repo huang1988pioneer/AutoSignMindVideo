@@ -1,125 +1,125 @@
 {
-  "generatedAt": "2026-11-28T20:53:35.460Z",
-  "runUrl": "https://github.com/huang1988pioneer/AutoSignMindVideo/actions/runs/46188600340",
+  "generatedAt": "2026-11-29T01:59:30.197Z",
+  "runUrl": "https://github.com/huang1988pioneer/AutoSignMindVideo/actions/runs/46213574880",
   "title": "MindVideo continuous check-in days",
   "accounts": [
     {
       "account": 1,
       "name": "MINDVIDEO_TOKEN1",
       "label": "feng33feng35feng3",
-      "status": "already_done",
-      "streak": 1,
-      "totalCredits": 404,
-      "remainingCredits": 177,
+      "status": "checked_in",
+      "streak": 2,
+      "totalCredits": 406,
+      "remainingCredits": 179,
       "usedCredits": 227,
       "gptImage2": {
         "remaining": 0,
         "used": 0,
         "total": 0
       },
-      "finishedAt": "2026-11-28T20:52:18.442Z"
+      "finishedAt": "2026-11-29T01:58:37.963Z"
     },
     {
       "account": 2,
       "name": "MINDVIDEO_TOKEN2",
       "label": "huang1988pioneer",
-      "status": "already_done",
-      "streak": 1,
-      "totalCredits": 332,
+      "status": "checked_in",
+      "streak": 2,
+      "totalCredits": 334,
       "remainingCredits": 3,
-      "usedCredits": 329,
+      "usedCredits": 331,
       "gptImage2": {
         "remaining": 0,
         "used": 0,
         "total": 0
       },
-      "finishedAt": "2026-11-28T20:52:22.924Z"
+      "finishedAt": "2026-11-29T01:58:42.909Z"
     },
     {
       "account": 3,
       "name": "MINDVIDEO_TOKEN3",
       "label": "chbondg_outloook",
-      "status": "already_done",
-      "streak": 1,
-      "totalCredits": 348,
+      "status": "checked_in",
+      "streak": 2,
+      "totalCredits": 350,
       "remainingCredits": 130,
-      "usedCredits": 218,
+      "usedCredits": 220,
       "gptImage2": {
         "remaining": 0,
         "used": 0,
         "total": 0
       },
-      "finishedAt": "2026-11-28T20:52:30.465Z"
+      "finishedAt": "2026-11-29T01:58:56.541Z"
     },
     {
       "account": 4,
       "name": "MINDVIDEO_TOKEN4",
       "label": "gaokaolevel3iptopscorer_outlook",
-      "status": "already_done",
-      "streak": 1,
-      "totalCredits": 394,
+      "status": "checked_in",
+      "streak": 2,
+      "totalCredits": 396,
       "remainingCredits": 120,
-      "usedCredits": 274,
+      "usedCredits": 276,
       "gptImage2": {
         "remaining": 0,
         "used": 0,
         "total": 0
       },
-      "finishedAt": "2026-11-28T20:52:49.448Z"
+      "finishedAt": "2026-11-29T01:58:51.488Z"
     },
     {
       "account": 5,
       "name": "MINDVIDEO_TOKEN5",
       "label": "huang1988pioneer_outlook",
-      "status": "already_done",
-      "streak": 1,
-      "totalCredits": 248,
+      "status": "checked_in",
+      "streak": 2,
+      "totalCredits": 250,
       "remainingCredits": 57,
-      "usedCredits": 191,
+      "usedCredits": 193,
       "gptImage2": {
         "remaining": 0,
         "used": 0,
         "total": 0
       },
-      "finishedAt": "2026-11-28T20:52:54.501Z"
+      "finishedAt": "2026-11-29T01:59:01.514Z"
     },
     {
       "account": 6,
       "name": "MINDVIDEO_TOKEN6",
       "label": "fengtuta_tuta",
-      "status": "already_done",
-      "streak": 1,
-      "totalCredits": 312,
+      "status": "checked_in",
+      "streak": 2,
+      "totalCredits": 314,
       "remainingCredits": 130,
-      "usedCredits": 182,
+      "usedCredits": 184,
       "gptImage2": {
         "remaining": 0,
         "used": 0,
         "total": 0
       },
-      "finishedAt": "2026-11-28T20:53:07.968Z"
+      "finishedAt": "2026-11-29T01:59:15.785Z"
     },
     {
       "account": 7,
       "name": "MINDVIDEO_TOKEN7",
       "label": "fengfence_fence",
-      "status": "already_done",
-      "streak": 1,
-      "totalCredits": 312,
+      "status": "checked_in",
+      "streak": 2,
+      "totalCredits": 314,
       "remainingCredits": 72,
-      "usedCredits": 240,
+      "usedCredits": 242,
       "gptImage2": {
         "remaining": 0,
         "used": 0,
         "total": 0
       },
-      "finishedAt": "2026-11-28T20:53:18.646Z"
+      "finishedAt": "2026-11-29T01:59:21.822Z"
     }
   ],
   "summary": {
     "recorded": 7,
-    "max": 1,
-    "min": 1,
-    "average": 1
+    "max": 2,
+    "min": 2,
+    "average": 2
   }
 }
