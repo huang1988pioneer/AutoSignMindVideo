@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T11:48:52.186Z",
-  "runUrl": "https://github.com/huang1988pioneer/AutoSignMindVideo/actions/runs/46258972927",
+  "generatedAt": "2026-11-29T14:07:53.872Z",
+  "runUrl": "https://github.com/huang1988pioneer/AutoSignMindVideo/actions/runs/46270962405",
   "title": "MindVideo continuous check-in days",
   "accounts": [
     {
@@ -17,7 +17,7 @@
         "used": 0,
         "total": 0
       },
-      "finishedAt": "2026-11-29T11:47:55.683Z"
+      "finishedAt": "2026-11-29T14:06:30.167Z"
     },
     {
       "account": 2,
@@ -33,7 +33,7 @@
         "used": 0,
         "total": 0
       },
-      "finishedAt": "2026-11-29T11:48:02.231Z"
+      "finishedAt": "2026-11-29T14:06:38.102Z"
     },
     {
       "account": 3,
@@ -49,7 +49,7 @@
         "used": 0,
         "total": 0
       },
-      "finishedAt": "2026-11-29T11:48:18.768Z"
+      "finishedAt": "2026-11-29T14:06:48.363Z"
     },
     {
       "account": 4,
@@ -65,7 +65,7 @@
         "used": 0,
         "total": 0
       },
-      "finishedAt": "2026-11-29T11:48:16.589Z"
+      "finishedAt": "2026-11-29T14:06:57.464Z"
     },
     {
       "account": 5,
@@ -81,7 +81,7 @@
         "used": 0,
         "total": 0
       },
-      "finishedAt": "2026-11-29T11:48:29.859Z"
+      "finishedAt": "2026-11-29T14:07:09.974Z"
     },
     {
       "account": 6,
@@ -97,7 +97,7 @@
         "used": 0,
         "total": 0
       },
-      "finishedAt": "2026-11-29T11:48:44.152Z"
+      "finishedAt": "2026-11-29T14:07:26.340Z"
     },
     {
       "account": 7,
@@ -113,7 +113,7 @@
         "used": 0,
         "total": 0
       },
-      "finishedAt": "2026-11-29T11:48:40.311Z"
+      "finishedAt": "2026-11-29T14:07:39.564Z"
     }
   ],
   "summary": {
