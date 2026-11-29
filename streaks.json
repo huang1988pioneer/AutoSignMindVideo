@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-11-29T01:59:30.197Z",
-  "runUrl": "https://github.com/huang1988pioneer/AutoSignMindVideo/actions/runs/46213574880",
+  "generatedAt": "2026-11-29T07:08:38.546Z",
+  "runUrl": "https://github.com/huang1988pioneer/AutoSignMindVideo/actions/runs/46236509949",
   "title": "MindVideo continuous check-in days",
   "accounts": [
     {
       "account": 1,
       "name": "MINDVIDEO_TOKEN1",
       "label": "feng33feng35feng3",
-      "status": "checked_in",
+      "status": "already_done",
       "streak": 2,
       "totalCredits": 406,
-      "remainingCredits": 179,
-      "usedCredits": 227,
+      "remainingCredits": 177,
+      "usedCredits": 229,
       "gptImage2": {
         "remaining": 0,
         "used": 0,
         "total": 0
       },
-      "finishedAt": "2026-11-29T01:58:37.963Z"
+      "finishedAt": "2026-11-29T07:07:26.637Z"
     },
     {
       "account": 2,
       "name": "MINDVIDEO_TOKEN2",
       "label": "huang1988pioneer",
-      "status": "checked_in",
+      "status": "already_done",
       "streak": 2,
       "totalCredits": 334,
       "remainingCredits": 3,
@@ -33,29 +33,29 @@
         "used": 0,
         "total": 0
       },
-      "finishedAt": "2026-11-29T01:58:42.909Z"
+      "finishedAt": "2026-11-29T07:07:32.454Z"
     },
     {
       "account": 3,
       "name": "MINDVIDEO_TOKEN3",
       "label": "chbondg_outloook",
-      "status": "checked_in",
+      "status": "already_done",
       "streak": 2,
       "totalCredits": 350,
-      "remainingCredits": 130,
-      "usedCredits": 220,
+      "remainingCredits": 128,
+      "usedCredits": 222,
       "gptImage2": {
         "remaining": 0,
         "used": 0,
         "total": 0
       },
-      "finishedAt": "2026-11-29T01:58:56.541Z"
+      "finishedAt": "2026-11-29T07:07:44.509Z"
     },
     {
       "account": 4,
       "name": "MINDVIDEO_TOKEN4",
       "label": "gaokaolevel3iptopscorer_outlook",
-      "status": "checked_in",
+      "status": "already_done",
       "streak": 2,
       "totalCredits": 396,
       "remainingCredits": 120,
@@ -65,13 +65,13 @@
         "used": 0,
         "total": 0
       },
-      "finishedAt": "2026-11-29T01:58:51.488Z"
+      "finishedAt": "2026-11-29T07:08:08.597Z"
     },
     {
       "account": 5,
       "name": "MINDVIDEO_TOKEN5",
       "label": "huang1988pioneer_outlook",
-      "status": "checked_in",
+      "status": "already_done",
       "streak": 2,
       "totalCredits": 250,
       "remainingCredits": 57,
@@ -81,29 +81,29 @@
         "used": 0,
         "total": 0
       },
-      "finishedAt": "2026-11-29T01:59:01.514Z"
+      "finishedAt": "2026-11-29T07:08:06.513Z"
     },
     {
       "account": 6,
       "name": "MINDVIDEO_TOKEN6",
       "label": "fengtuta_tuta",
-      "status": "checked_in",
+      "status": "already_done",
       "streak": 2,
       "totalCredits": 314,
-      "remainingCredits": 130,
-      "usedCredits": 184,
+      "remainingCredits": 128,
+      "usedCredits": 186,
       "gptImage2": {
         "remaining": 0,
         "used": 0,
         "total": 0
       },
-      "finishedAt": "2026-11-29T01:59:15.785Z"
+      "finishedAt": "2026-11-29T07:08:25.943Z"
     },
     {
       "account": 7,
       "name": "MINDVIDEO_TOKEN7",
       "label": "fengfence_fence",
-      "status": "checked_in",
+      "status": "already_done",
       "streak": 2,
       "totalCredits": 314,
       "remainingCredits": 72,
@@ -113,7 +113,7 @@
         "used": 0,
         "total": 0
       },
-      "finishedAt": "2026-11-29T01:59:21.822Z"
+      "finishedAt": "2026-11-29T07:08:28.728Z"
     }
   ],
   "summary": {
